@@ -173,6 +173,7 @@ export type DialogModalOptions = {
   type?: DialogType
   className?: string
   onClose?: () => void
+  stopInstallAppName?: string
 }
 
 export interface ExternalLinkDialogOptions {
